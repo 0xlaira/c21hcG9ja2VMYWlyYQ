@@ -12,49 +12,55 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
 
 
 ===== [1/1] Laira =====
-[1]Laira       |08:14:25 | 29-11-2026| login OK @lairagayatri | score=3650 rank=2089
-[1]Laira       |08:14:25 | 29-11-2026| serverTime=2026-11-29T08:14:25.000Z local=2026-11-29T08:14:25.741Z
+[1]Laira       |09:22:18 | 30-11-2026| login OK @lairagayatri | score=3740 rank=1995
+[1]Laira       |09:22:18 | 30-11-2026| serverTime=2026-11-30T09:22:18.000Z local=2026-11-30T09:22:18.733Z
 --> [1]Laira menjalankan: Claim Daily
-[1]Laira       |08:14:26 | 29-11-2026| daily: OK +10 poin score=3660
---> [1]Laira menjalankan: Auto All Tasks (8 pending)
-[1]Laira       |08:14:28 | 29-11-2026| [1/8] 4782e039 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4782e039-7a8b-40b8-b2e2-e8513efae1df","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212694893620436 | proof=https://x.com/lairagayatri/status/2126952645336046329
-[1]Laira       |08:14:28 | 29-11-2026| delay 10s...
-[1]Laira       |08:14:40 | 29-11-2026| [2/8] 87e50581 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4782e039-7a8b-40b8-b2e2-e8513efae1df","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212694893620436 | proof=https://x.com/lairagayatri/status/2126952345045594432
-[1]Laira       |08:14:40 | 29-11-2026| delay 10s...
-[1]Laira       |08:14:51 | 29-11-2026| [3/8] 70909bab (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4782e039-7a8b-40b8-b2e2-e8513efae1df","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212694893620436 | proof=https://x.com/lairagayatri/status/2126952398625866966
-[1]Laira       |08:14:51 | 29-11-2026| delay 10s...
-[1]Laira       |08:15:03 | 29-11-2026| [4/8] 1d1eb12c (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4782e039-7a8b-40b8-b2e2-e8513efae1df","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212694893620436 | proof=https://x.com/lairagayatri/status/2126952706676913706
-[1]Laira       |08:15:03 | 29-11-2026| delay 10s...
-[1]Laira       |08:15:14 | 29-11-2026| [5/8] a0bc0e58 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4782e039-7a8b-40b8-b2e2-e8513efae1df","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212694893620436 | proof=https://x.com/lairagayatri/status/2126952683932796591
-[1]Laira       |08:15:14 | 29-11-2026| delay 10s...
-[1]Laira       |08:15:26 | 29-11-2026| [6/8] 3f5fb2d5 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4782e039-7a8b-40b8-b2e2-e8513efae1df","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212694893620436 | proof=https://x.com/lairagayatri/status/2126952690072366676
-[1]Laira       |08:15:26 | 29-11-2026| delay 10s...
-[1]Laira       |08:15:37 | 29-11-2026| [7/8] 3f5ce0b6 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4782e039-7a8b-40b8-b2e2-e8513efae1df","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212694893620436 | proof=https://x.com/lairagayatri/status/2126952705491245793
-[1]Laira       |08:15:37 | 29-11-2026| delay 10s...
-[1]Laira       |08:15:49 | 29-11-2026| [8/8] 4cdfafa2 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4782e039-7a8b-40b8-b2e2-e8513efae1df","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212694893620436 | proof=https://x.com/lairagayatri/status/2126952971360420260
-[1]Laira       |08:15:49 | 29-11-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
-[1]Laira       |08:15:50 | 29-11-2026| [1/1] 4782e039 (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"4782e039-7a8b-40b8-b2e2-e8513efae1df","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2126948936204362 | proof=https://x.com/lairagayatri/status/2126952839522185762
+[1]Laira       |09:22:20 | 30-11-2026| daily: OK +10 poin score=3750
+--> [1]Laira menjalankan: Auto All Tasks (11 pending)
+[1]Laira       |09:22:22 | 30-11-2026| [1/11] 149030a6 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"149030a6-7c70-40c9-ad9b-ba700713e0f4","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212726875895595 | proof=https://x.com/lairagayatri/status/2127331845674501528
+[1]Laira       |09:22:22 | 30-11-2026| delay 10s...
+[1]Laira       |09:22:34 | 30-11-2026| [2/11] 4a2c2fc4 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"149030a6-7c70-40c9-ad9b-ba700713e0f4","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212726875895595 | proof=https://x.com/lairagayatri/status/2127332172414534288
+[1]Laira       |09:22:34 | 30-11-2026| delay 10s...
+[1]Laira       |09:22:46 | 30-11-2026| [3/11] 1b6a1e76 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"149030a6-7c70-40c9-ad9b-ba700713e0f4","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212726875895595 | proof=https://x.com/lairagayatri/status/2127332064647366208
+[1]Laira       |09:22:46 | 30-11-2026| delay 10s...
+[1]Laira       |09:22:58 | 30-11-2026| [4/11] 435444af (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"149030a6-7c70-40c9-ad9b-ba700713e0f4","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212726875895595 | proof=https://x.com/lairagayatri/status/2127331997747887396
+[1]Laira       |09:22:58 | 30-11-2026| delay 10s...
+[1]Laira       |09:23:10 | 30-11-2026| [5/11] b894c6c0 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"149030a6-7c70-40c9-ad9b-ba700713e0f4","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212726875895595 | proof=https://x.com/lairagayatri/status/2127332090356269893
+[1]Laira       |09:23:10 | 30-11-2026| delay 10s...
+[1]Laira       |09:23:25 | 30-11-2026| [6/11] a77eaf84 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"149030a6-7c70-40c9-ad9b-ba700713e0f4","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212726875895595 | proof=https://x.com/lairagayatri/status/2127332136601144664
+[1]Laira       |09:23:25 | 30-11-2026| delay 10s...
+[1]Laira       |09:23:37 | 30-11-2026| [7/11] 2331b263 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"149030a6-7c70-40c9-ad9b-ba700713e0f4","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212726875895595 | proof=https://x.com/lairagayatri/status/2127332220831680212
+[1]Laira       |09:23:37 | 30-11-2026| delay 10s...
+[1]Laira       |09:23:50 | 30-11-2026| [8/11] 1a6f7aeb (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"149030a6-7c70-40c9-ad9b-ba700713e0f4","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212726875895595 | proof=https://x.com/lairagayatri/status/2127332447982284802
+[1]Laira       |09:23:50 | 30-11-2026| delay 10s...
+[1]Laira       |09:24:02 | 30-11-2026| [9/11] fefd4300 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"149030a6-7c70-40c9-ad9b-ba700713e0f4","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212726875895595 | proof=https://x.com/lairagayatri/status/2127332309964515892
+[1]Laira       |09:24:02 | 30-11-2026| delay 10s...
+[1]Laira       |09:24:14 | 30-11-2026| [10/11] cf66ed7b (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"149030a6-7c70-40c9-ad9b-ba700713e0f4","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212726875895595 | proof=https://x.com/lairagayatri/status/2127332252014110785
+[1]Laira       |09:24:14 | 30-11-2026| delay 10s...
+[1]Laira       |09:24:26 | 30-11-2026| [11/11] 9e2b4046 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"149030a6-7c70-40c9-ad9b-ba700713e0f4","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212726875895595 | proof=https://x.com/lairagayatri/status/2127332520967679869
+[1]Laira       |09:24:26 | 30-11-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
+[1]Laira       |09:24:27 | 30-11-2026| [1/1] 149030a6 (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"149030a6-7c70-40c9-ad9b-ba700713e0f4","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2127268758955950 | proof=https://x.com/lairagayatri/status/2127332466847603820
 --> [1]Laira menjalankan: Watch Anime
-[1]Laira       |08:15:50 | 29-11-2026| watch: semua video sudah completed
+[1]Laira       |09:24:28 | 30-11-2026| watch: semua video sudah completed
 --> [1]Laira menjalankan: Read Article
-[1]Laira       |08:15:51 | 29-11-2026| news: 35/35 artikel selesai dibaca
-[1]Laira       |08:15:52 | 29-11-2026| mint eligibility: {"userId":"1702766496538304512","wallet":{"state":"registered","ready":true},"youtube":{"url":"","status":"unsubmitted","revision":"","submittedAt":null,"reviewedAt":null,"note":"","checkedAt":null,"a
-[1]Laira       |08:15:52 | 29-11-2026| news: semua artikel sudah dibaca
+[1]Laira       |09:24:28 | 30-11-2026| news: 35/35 artikel selesai dibaca
+[1]Laira       |09:24:29 | 30-11-2026| mint eligibility: {"userId":"1702766496538304512","wallet":{"state":"registered","ready":true},"youtube":{"url":"","status":"unsubmitted","revision":"","submittedAt":null,"reviewedAt":null,"note":"","checkedAt":null,"a
+[1]Laira       |09:24:29 | 30-11-2026| news: semua artikel sudah dibaca
 --> [1]Laira menjalankan: Quiz Anime
 --> [1]Laira menjalankan: Music Missions (realtime, bisa lama!)
-[1]Laira       |08:15:53 | 29-11-2026| music: kedua misi sudah tercapai, stop
-[1]Laira       |08:15:53 | 29-11-2026| mission music-listens-10: sudah diklaim
-[1]Laira       |08:15:53 | 29-11-2026| mission music-minutes-30: sudah diklaim
-[1]Laira       |08:15:53 | 29-11-2026| mission anime-completed-3: sudah diklaim
+[1]Laira       |09:24:30 | 30-11-2026| music: kedua misi sudah tercapai, stop
+[1]Laira       |09:24:31 | 30-11-2026| mission music-listens-10: sudah diklaim
+[1]Laira       |09:24:31 | 30-11-2026| mission music-minutes-30: sudah diklaim
+[1]Laira       |09:24:31 | 30-11-2026| mission anime-completed-3: sudah diklaim
 --> [1]Laira menjalankan: Claim Missions
-[1]Laira       |08:15:53 | 29-11-2026| mission music-listens-10: sudah diklaim
-[1]Laira       |08:15:53 | 29-11-2026| mission music-minutes-30: sudah diklaim
-[1]Laira       |08:15:53 | 29-11-2026| mission anime-completed-3: sudah diklaim
+[1]Laira       |09:24:31 | 30-11-2026| mission music-listens-10: sudah diklaim
+[1]Laira       |09:24:31 | 30-11-2026| mission music-minutes-30: sudah diklaim
+[1]Laira       |09:24:31 | 30-11-2026| mission anime-completed-3: sudah diklaim
 --> [1]Laira menjalankan: Check Eligibility
 
 --- eligibility [1]Laira ---
-  @lairagayatri | score=3650 rank=2089
-  tasks    [####----------------] 2/10
+  @lairagayatri | score=3740 rank=1995
+  tasks    [########------------] 8/19
   mission  music-listens-10:      claimed
   mission  music-minutes-30:      claimed
   mission  anime-completed-3:     claimed
@@ -65,17 +71,17 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
   mint: requirementsMet=false mintOpen=false discord=true
 
 --> [1]Laira menjalankan: Read Manga
-[1]Laira       |08:15:55 | 29-11-2026| manga: 0/13 chapter belum completed
+[1]Laira       |09:24:34 | 30-11-2026| manga: 0/13 chapter belum completed
 --> [1]Laira menjalankan: Get Gift
-[1]Laira       |08:15:57 | 29-11-2026| gift: 3/12 belum diterima
-[1]Laira       |08:15:57 | 29-11-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Laira       |08:16:00 | 29-11-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Laira       |08:16:02 | 29-11-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Laira       |09:24:36 | 30-11-2026| gift: 3/12 belum diterima
+[1]Laira       |09:24:36 | 30-11-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Laira       |09:24:39 | 30-11-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Laira       |09:24:41 | 30-11-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
 --> [1]Laira menjalankan: Setup Profile
-[1]Laira       |08:16:05 | 29-11-2026| profile: bio="https://x.com/lairagayatri" fav=amato rewardAt=1791685377
-[1]Laira       |08:16:05 | 29-11-2026| profile: bonus sudah diklaim, skip
+[1]Laira       |09:24:44 | 30-11-2026| profile: bio="https://x.com/lairagayatri" fav=amato rewardAt=1791685377
+[1]Laira       |09:24:44 | 30-11-2026| profile: bonus sudah diklaim, skip
 --> [1]Laira menjalankan: Bind Wallet
-[1]Laira       |08:16:05 | 29-11-2026| wallet: sudah terikat 5jCPH6kWzk... (solana)
+[1]Laira       |09:24:44 | 30-11-2026| wallet: sudah terikat 5jCPH6kWzk... (solana)
 
 == RINGKASAN ==
-- Laira: daily=claimed | tasks OK 9/9 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
+- Laira: daily=claimed | tasks OK 12/12 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
